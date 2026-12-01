@@ -1,0 +1,20 @@
+{
+  "name": "anyio",
+  "package": "anyio",
+  "version": "1.0.0",
+  "title": "مكتبة anyio — البرمجة غير المتزامنة عبر المكتبات للغة APL",
+  "description": "البرمجة غير المتزامنة عبر المكتبات. كلمات عربية للغة APL تلف حزمة anyio.",
+  "entry": "anyio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anyio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anyio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anyio"
+}
