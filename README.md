@@ -24,7 +24,7 @@ pip install anyio
 
 ## الكلمات اللي بتضيفها
 
-**453 عنصراً عربياً** (الدوال: 447، الثوابت: 6).
+**445 عنصراً عربياً** (الدوال: 439، الثوابت: 6).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -385,8 +385,6 @@ pip install anyio
 | `أنييو_مسار_اقرأ_نص` | `anyio.Path.read_text` | دالة |
 | `أنييو_مسار_اكتب_بايتات` | `anyio.Path.write_bytes` | دالة |
 | `أنييو_مسار_اكتب_نص` | `anyio.Path.write_text` | دالة |
-| `أنييو_مسار_انسخ` | `anyio.Path.copy` | دالة |
-| `أنييو_مسار_انسخ_ينتو` | `anyio.Path.copy_into` | دالة |
 | `أنييو_مسار_تاوتش` | `anyio.Path.touch` | دالة |
 | `أنييو_مسار_تشمود` | `anyio.Path.chmod` | دالة |
 | `أنييو_مسار_جلوب` | `anyio.Path.glob` | دالة |
@@ -403,19 +401,14 @@ pip install anyio
 | `أنييو_مسار_ساميفيل` | `anyio.Path.samefile` | دالة |
 | `أنييو_مسار_سيملينك_إلى` | `anyio.Path.symlink_to` | دالة |
 | `أنييو_مسار_طابق` | `anyio.Path.match` | دالة |
-| `أنييو_مسار_فروم_وري` | `anyio.Path.from_uri` | دالة |
-| `أنييو_مسار_فول_طابق` | `anyio.Path.full_match` | دالة |
 | `أنييو_مسار_كود` | `anyio.Path.cwd` | دالة |
 | `أنييو_مسار_لتشمود` | `anyio.Path.lchmod` | دالة |
 | `أنييو_مسار_لستات` | `anyio.Path.lstat` | دالة |
 | `أنييو_مسار_مكدير` | `anyio.Path.mkdir` | دالة |
-| `أنييو_مسار_موف` | `anyio.Path.move` | دالة |
-| `أنييو_مسار_موف_ينتو` | `anyio.Path.move_into` | دالة |
 | `أنييو_مسار_هاردلينك_إلى` | `anyio.Path.hardlink_to` | دالة |
 | `أنييو_مسار_هل_ابسولوت` | `anyio.Path.is_absolute` | دالة |
 | `أنييو_مسار_هل_الأول_دخولاً` | `anyio.Path.is_fifo` | دالة |
 | `أنييو_مسار_هل_بلوك_ديفيك` | `anyio.Path.is_block_device` | دالة |
-| `أنييو_مسار_هل_جونكتيون` | `anyio.Path.is_junction` | دالة |
 | `أنييو_مسار_هل_حرف_ديفيك` | `anyio.Path.is_char_device` | دالة |
 | `أنييو_مسار_هل_دير` | `anyio.Path.is_dir` | دالة |
 | `أنييو_مسار_هل_ريسيرفيد` | `anyio.Path.is_reserved` | دالة |
@@ -425,7 +418,6 @@ pip install anyio
 | `أنييو_مسار_هل_ماونت` | `anyio.Path.is_mount` | دالة |
 | `أنييو_مسار_هل_ملف` | `anyio.Path.is_file` | دالة |
 | `أنييو_مسار_هوم` | `anyio.Path.home` | دالة |
-| `أنييو_مسار_والك` | `anyio.Path.walk` | دالة |
 | `أنييو_مسار_ونلينك` | `anyio.Path.unlink` | دالة |
 | `أنييو_مسار_ونير` | `anyio.Path.owner` | دالة |
 | `أنييو_مسار_ويث_اسم` | `anyio.Path.with_name` | دالة |
